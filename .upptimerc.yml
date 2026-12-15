@@ -6,8 +6,6 @@ sites:
     url: https://gnosispay.com/
   - name: "GnosisPay API"
     url: https://core.prod.gnosispay.com/user-api/health
-    headers:
-      - "x-synthetic-token: $SYNTHETIC_TOKEN"
   # - name: "GnosisPay Testnet RPC"
   #   method: POST
   #   url: https://rpc.dev.gnosispay.network
